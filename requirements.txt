@@ -1,0 +1,30 @@
+# requirements.txt — Approximate-Computing CNN (VGG16 / CIFAR-10 notebooks)
+#
+# Versions are intentionally NOT pinned: the notebooks were developed in
+# Google Colab. Use one recent, mutually compatible PyTorch + torchvision pair
+# from https://pytorch.org (pick the build matching your CUDA version).
+
+# Core deep learning
+torch
+torchvision
+torchsummary
+ptflops            # FLOPs / MACs counting (used in the notebooks)
+# helper modules imported by notebook 03 only (add them next to the notebook):
+#   prune.py, dataset.py  -- local thesis code, not pip packages
+
+# Data / clustering
+scikit-learn       # KMeans used by ConvApprox
+scipy
+numpy
+pandas
+
+# Image handling
+Pillow
+scikit-image       # skimage
+opencv-python      # cv2 (notebook 03)
+
+# Plotting
+matplotlib
+
+# NOTEBOOKS also contain Google Colab cells (google.colab) -- remove/skip them
+# when running locally; `google-colab` is not a pip-installable dependency here.

@@ -1,0 +1,16 @@
+# Datasets (see Dataset/README.md) -- never commit
+CIFAR10/
+cifar-10-python.tar.gz
+data/
+*.tar.gz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Model checkpoints / outputs -- share weights via GitHub Releases, not git
+*.pth
+*.pt
+*.ckpt
