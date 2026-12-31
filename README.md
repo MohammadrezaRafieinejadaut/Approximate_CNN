@@ -13,9 +13,13 @@ Approximate computing (AC) can cut the energy and computation cost of convolutio
 ├── Dataset/
 │   └── README.md                  # Download links and setup instructions (datasets)
 ├── Notebook/
-│   ├── 01_VGG16_Baseline_CIFAR10.ipynb
-│   ├── 02_VGG16_ConvApprox_plus_Pruning_CIFAR10.ipynb
-│   └── 03_VGG16_ConvApprox_AllLayer_Pruning_Based_on_Article.ipynb
+│   ├── 01 VGG16_Custom_Model(with_all_layer_pruning__based_article).ipynb
+│   ├── 02 VGG16_Custom_Model(without_convapprox).ipynb
+│   └── 03 VGG16_Custom_Model(Convapprox+Pruning).ipynb
+│   └── 04 Resnet101_Custom_Model(with_Firstlayer_based_article).ipynb
+│   └── 05 Resnet101_Custom_Model(Convapprox).ipynb
+│   └── 06 Resnet101_Custom_Model(Convapprox+Pruning).ipynb
+
 ├── README.md                      # Project overview and documentation (this file)
 └── requirements.txt               # Python dependencies
 ```
