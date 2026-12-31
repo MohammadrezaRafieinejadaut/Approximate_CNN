@@ -71,7 +71,7 @@ The paper evaluates the method on **4 networks** (VGG16, ResNet50, ResNet101, De
 
 Headline claim of the paper: with the approximate first layer **plus 80 % pruning of all layers**, DenseNet121 on CIFAR-10 improves accuracy by **≈17 %** and performance (FLOPs) by **≈10 %** over the baseline network. Pruning rates of 40–90 % are reported throughout the paper; on SVHN the method stays ahead of baseline and [35] even at 90 % pruning.
 
-> ⚠️ The notebooks in this repository cover only the **VGG16 / CIFAR-10** part of that study. The ResNet50/101 and DenseNet121 experiments and the SVHN / RAF-DB / Compound RAF-DB results exist only in the thesis/paper, not as notebooks here.
+> ⚠️ The notebooks in this repository cover only the **VGG16, Resnet101 / CIFAR-10** part of that study. The ResNet50 and DenseNet121 experiments and the SVHN / RAF-DB / Compound RAF-DB results exist only in the thesis/paper, not as notebooks here.
 
 ## Dataset
 
@@ -117,3 +117,6 @@ Then run the cells of a notebook top to bottom. Notes:
 ## Acknowledgements
 
 Master’s thesis, Department of Electrical and Computer Engineering, Kharazmi University (Tehran): “Using Approximate Computing Methods in Convolutional Neural Networks to Improve Accuracy and Efficiency” (2022; supervisors: Dr. Mohammadreza Binesh Marvasti, Dr. Seyyed Amir Asghari). Defence grade: **19.60/20**.
+
+[35] Chung, G. S., & Won, C. S. (2020). Filter pruning by image channel reduction in pre-trained convolutional neural networks. Multimedia Tools and Applications.
+DOI: 10.1007/s11042-020-09373-9
